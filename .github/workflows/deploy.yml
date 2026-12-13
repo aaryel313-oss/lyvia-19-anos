@@ -17,6 +17,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./lyvia-19-anos-github-pages
     steps:
       - name: Checkout do código
         uses: actions/checkout@v4
@@ -24,7 +27,7 @@ jobs:
       - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Instalar dependências
         run: npm install
@@ -35,7 +38,7 @@ jobs:
       - name: Enviar pasta out para o GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./out
+          path: ./lyvia-19-anos-github-pages/out
 
   deploy:
     environment:
