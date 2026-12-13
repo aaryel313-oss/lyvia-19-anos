@@ -1,16 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+  basePath: '/lyvia-19-anos',
+  assetPrefix: '/lyvia-19-anos/',
+  trailingSlash: true,
   images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'i.scdn.co',
-      },
-      {
-        protocol: 'https',
-        hostname: '*.scdn.co',
-      },
-    ],
+    unoptimized: true,
   },
 };
 
